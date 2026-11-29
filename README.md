@@ -5,10 +5,6 @@
 
 <br>
 
-<a href="https://stewartcdjr.app"><img src="assets/site.png" alt="stewartcdjr.app" width="100%"></a>
-
-<br>
-
 <img src="assets/agent.png" alt="Lead agent: plans my follow-up and logs every touch to the CRM" width="100%">
 
 <br>

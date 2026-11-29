@@ -2,14 +2,14 @@
 
 **I sell cars, and I build the AI tools that help me sell more of them.**
 
-Internet Sales Manager at Stewart Chrysler Dodge Jeep Ram and Stewart Chevrolet in Colma, CA. Bilingual in English and Spanish.
+Internet Sales Manager at Stewart Chrysler Dodge Jeep Ram in Colma, CA, and since November 2026 at Stewart Chevrolet too. Bilingual in English and Spanish.
 Looking for my next step in tech sales: **SDR, BDR and Account Executive** roles in the Bay Area or remote.
 
 [LinkedIn](https://www.linkedin.com/in/silvio-de-la-cruz-7948703aa) · [stewartcdjr.app](https://stewartcdjr.app)
 
 ---
 
-## On the sales floor
+## On the sales floor (Stewart CDJR)
 
 | | |
 |---|---|

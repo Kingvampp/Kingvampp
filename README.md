@@ -1,12 +1,17 @@
-### Hi, I'm Silvio.
+<img src="assets/banner.png" alt="Silvio De La Cruz. I sell cars and build the software that brings me buyers." width="100%">
 
-I sell cars in the Bay Area and build the software that brings me buyers.
+<br>
 
-**Working on**
+<a href="https://stewartcdjr.app"><img src="assets/site.png" alt="stewartcdjr.app" width="100%"></a>
 
-- **[stewartcdjr.app](https://stewartcdjr.app)**: a car-shopping site I run on my own. Grew from ~440 to 7,000+ monthly visitors, and Google's AI answer for a new Ram TRX in California cites it.
-- **Lead agent**: AI follow-up for 1,500+ customers that logs every text and email to the CRM, plus a Facebook Marketplace lister (44K+ clicks in 30 days). Private, since it touches customer data.
+<br>
 
-**Built with** Vercel · Supabase · Cloudflare · Claude
+<img src="assets/agent.png" alt="Lead agent: plans my follow-up and logs every touch to the CRM" width="100%">
 
-**Elsewhere** [LinkedIn](https://www.linkedin.com/in/silvio-de-la-cruz-7948703aa) · English / Español
+<br>
+
+<p align="center">
+  <a href="https://stewartcdjr.app">stewartcdjr.app</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/silvio-de-la-cruz-7948703aa">LinkedIn</a> &nbsp;·&nbsp;
+  Built with Vercel, Supabase, Cloudflare and Claude
+</p>

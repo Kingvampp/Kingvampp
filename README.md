@@ -13,8 +13,8 @@ Looking for my next step in tech sales: **SDR, BDR and Account Executive** roles
 
 | | |
 |---|---|
-| **15** | cars sold a month |
 | **2nd of 7** | salespeople at the store |
+| **1,500+** | customers in my follow-up pipeline |
 | **~$50K** | average deal |
 | **~$65K** | store gross in my best month |
 | **~40 calls + 120 texts** | every day, in English and Spanish |

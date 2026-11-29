@@ -3,7 +3,7 @@
 **I sell cars, and I build the AI tools that help me sell more of them.**
 
 Internet Sales Manager at Stewart Chrysler Dodge Jeep Ram in Colma, CA, and since November 2026 at Stewart Chevrolet too. Bilingual in English and Spanish.
-Looking for my next step in tech sales: **SDR, BDR and Account Executive** roles in the Bay Area or remote.
+Always down to talk sales, AI or trucks.
 
 [LinkedIn](https://www.linkedin.com/in/silvio-de-la-cruz-7948703aa) · [stewartcdjr.app](https://stewartcdjr.app)
 
@@ -32,7 +32,7 @@ Plans my daily outreach and keeps 1,500+ customers in a follow-up cadence. Every
 **Facebook Marketplace agent**
 Lists the store's inventory on Marketplace automatically. 44K+ clicks in 30 days.
 
-> The code for these runs on real customer data, so the repositories are private. Happy to walk through a live demo.
+> These run on real customer data, so the code stays private. Ask me for a live demo.
 
 ## Before cars
 

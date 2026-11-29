@@ -1,4 +1,4 @@
-<img src="assets/banner.png" alt="Silvio De La Cruz. I sell cars and build the software that brings me buyers." width="100%">
+<img src="assets/terminal.png" alt="Silvio De La Cruz. Internet Sales Manager at Stewart CDJR and Stewart Chevrolet. I sell cars and build the software that brings me buyers." width="100%">
 
 <br>
 

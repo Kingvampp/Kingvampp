@@ -10,6 +10,7 @@
 <br>
 
 <p align="center">
+  <a href="https://silviodlc.app">silviodlc.app</a> &nbsp;·&nbsp;
   <a href="https://stewartcdjr.app">stewartcdjr.app</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/silvio-de-la-cruz-7948703aa">LinkedIn</a> &nbsp;·&nbsp;
   Built with Vercel, Supabase, Cloudflare and Claude
